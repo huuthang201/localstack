@@ -1,2 +1,4 @@
 s3/localstack-data/cache/
 s3/.env
+localstack/s3/localstack-data/cache
+.env
